@@ -1,11 +1,6 @@
 import re
 
 def validate_user_data(data, is_update=False):
-    """
-    Kiểm tra toàn bộ dữ liệu user.
-    Trả về chuỗi thông báo lỗi nếu có, trả về None nếu hợp lệ.
-    Tham số is_update=True dùng cho phương thức PUT (vì PUT có thể chỉ cập nhật 1 trường).
-    """
     if not data:
         return "Dữ liệu không hợp lệ hoặc trống!"
 
